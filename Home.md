@@ -8,5 +8,5 @@ Here is the basic set of tasks to get the utility running.
 
 Here is the next set of things that I need to do:
 
-* Separate the tests from the actual code.
 * Create an Emacs script that will call this utility.
+* Better format the output.
